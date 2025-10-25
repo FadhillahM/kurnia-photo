@@ -1,0 +1,10 @@
+
+/* Simple stylesheet for Kurnia Photo Studio demo */
+body { font-family: Arial, sans-serif; margin:0; padding:0; color:#222; background:#f7f7f7; }
+.container { width:90%; max-width:940px; margin:0 auto; padding:20px; }
+.site-header { background:#111; color:#fff; padding:20px 0; }
+.site-header h1 { margin:0; }
+.site-nav { margin:15px 0; }
+.card { background:#fff; padding:15px; margin:10px 0; border-radius:8px; box-shadow:0 1px 3px rgba(0,0,0,0.08); }
+.site-footer { text-align:center; padding:15px 0; color:#666; margin-top:30px; }
+.btn { display:inline-block; padding:8px 12px; background:#0066cc; color:#fff; text-decoration:none; border-radius:6px; }
